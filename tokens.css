@@ -1,0 +1,41 @@
+/* ShibirJiudhora design tokens - Blue + White system */
+:root {
+  --c-primary: #1455B8;
+  --c-primary-dark: #0F4499;
+  --c-navy: #0B2E59;
+  --c-tint: #EAF2FF;
+  --c-white: #FFFFFF;
+  --c-bg: #F5F7FB;
+  --c-text: #0F2342;
+  --c-muted: #566680;
+  --c-line: #D6E2F5;
+  --c-danger: #B42318;
+  --c-success: #1B7F4B;
+  --c-warning: #B54708;
+
+  --font-bn: "Hind Siliguri", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-en: "Inter", "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --fs-xs: 0.8125rem;
+  --fs-sm: 0.9375rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.375rem;
+  --fs-2xl: 1.75rem;
+  --fs-3xl: 2.25rem;
+  --fs-4xl: clamp(2.25rem, 5vw, 3.5rem);
+
+  --sp-1: 0.25rem; --sp-2: 0.5rem; --sp-3: 0.75rem; --sp-4: 1rem;
+  --sp-5: 1.5rem; --sp-6: 2rem; --sp-7: 3rem; --sp-8: 4.5rem;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --shadow-sm: 0 1px 2px rgba(11, 46, 89, 0.08);
+  --shadow-md: 0 8px 24px rgba(11, 46, 89, 0.12);
+
+  --container: 1200px;
+  --header-h: 72px;
+  --z-header: 50;
+  --z-toast: 100;
+}

@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.netlify/
+public/assets/vendor/
+public/assets/js/core/env.js
+*.log
+.DS_Store

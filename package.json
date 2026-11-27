@@ -1,0 +1,21 @@
+{
+  "name": "shibirjiudhora",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "ShibirJiudhora - bilingual public information and education website with admin CMS",
+  "engines": { "node": ">=20.6" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:local": "node --env-file=.env scripts/build.mjs",
+    "dev": "npm run build:local && netlify dev",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4",
+    "dompurify": "^3.1.6"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.36.0"
+  }
+}
